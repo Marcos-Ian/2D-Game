@@ -72,3 +72,9 @@ SpriteGameOpenTk/
 - .NET 6.0 or higher
 - OpenTK 4.x
 - SixLabors.ImageSharp (for texture loading)
+
+
+## Assets
+
+- Wizard : https://craftpix.net/freebies/free-wizard-sprite-sheets-pixel-art/
+- Fountain background : https://craftpix.net/freebies/free-castle-interior-pixel-game-backgrounds/
