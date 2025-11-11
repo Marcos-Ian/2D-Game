@@ -6,15 +6,71 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
+
   <ItemGroup>
-    <Content Include="Sprite_Character.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    <None Remove="Backgrounds\background 1.png" />
+    <None Remove="Wanderer Magican\Attack_1.png" />
+    <None Remove="Wanderer Magican\Attack_2.png" />
+    <None Remove="Wanderer Magican\Charge_1.png" />
+    <None Remove="Wanderer Magican\Charge_2.png" />
+    <None Remove="Wanderer Magican\Dead.png" />
+    <None Remove="Wanderer Magican\Hurt.png" />
+    <None Remove="Wanderer Magican\Idle.png" />
+    <None Remove="Wanderer Magican\Jump.png" />
+    <None Remove="Wanderer Magican\Magic_arrow.png" />
+    <None Remove="Wanderer Magican\Magic_sphere.png" />
+    <None Remove="Wanderer Magican\Run.png" />
+    <None Remove="Wanderer Magican\Walk.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Backgrounds\background 1.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Wanderer Magican\Attack_1.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Wanderer Magican\Attack_2.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Wanderer Magican\Charge_1.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Wanderer Magican\Charge_2.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Wanderer Magican\Dead.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Wanderer Magican\Hurt.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Wanderer Magican\Idle.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Wanderer Magican\Jump.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Wanderer Magican\Magic_arrow.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Wanderer Magican\Magic_sphere.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Wanderer Magican\Run.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Wanderer Magican\Walk.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
   </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="OpenTK" Version="4.9.4" />
     <PackageReference Include="SixLabors.ImageSharp" Version="3.1.12" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Wanderer Magican\Backgrounds\" />
   </ItemGroup>
 
 </Project>
